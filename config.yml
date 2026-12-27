@@ -1,0 +1,12 @@
+# Aluminium foil runs over eight rollers. A dirty roller makes a tiny hole at every turn. Which one is it?
+rollers: [160, 180, 200, 215, 240, 260, 300, 320]    # diameters in millimetres, in the order of the line
+view: 9000           # millimetres of foil that the camera looks at
+seen: 0.65           # share of the roller's holes that the camera finds
+shake: 6             # millimetres, error of one position
+dust: 9              # holes from dust, by chance, in the same piece of foil
+none: 0.2            # share of cases without a dirty roller, only dust
+close: 16            # a hole fits a roller when it is this close to the expected place
+least: 0.4           # fewer holes than this share of the expected ones: no roller is to blame
+stop: 10             # minutes to stop the line and start it again
+clean: 12            # minutes to check and clean one roller
+cases: 2000
